@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
-"""Add a Model Serving layer to display slide 14.
+"""Add a Model Serving layer to display slide 15.
 
-Slide 14 is a full-slide PNG with a separate clickable public-link overlay.
+This content moved from page 14 to page 15 when the Lambda prompt example was
+inserted after page 10.  The script filename is retained for compatibility.
+Slide 15 is a full-slide PNG with a separate clickable public-link overlay.
 Because the source presentation may be open in PowerPoint, this script always
 writes a separate review deck and never overwrites the source.
 """
@@ -26,7 +28,7 @@ SOURCE = ROOT / "presentation" / "Agile_AI_Partnership.pptx"
 OUTPUT = ROOT / "presentation" / "Agile_AI_Partnership_14P_ModelServing追加版.pptx"
 PREVIEW = ROOT / "presentation" / "assets" / "Agile_AI_Partnership_14P_ModelServing.png"
 
-DISPLAY_SLIDE_NUMBER = 14
+DISPLAY_SLIDE_NUMBER = 15
 EXPECTED_SIZE = (1376, 768)
 
 REGULAR_FONT = Path("/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc")
@@ -116,7 +118,10 @@ def estimate_background(
     sx = xx[keep].astype(np.float64)
     sy = yy[keep].astype(np.float64)
     if len(sx) < 100:
-        raise SystemExit("Not enough clean paper pixels to rebuild slide 14")
+        raise SystemExit(
+            f"Not enough clean paper pixels to rebuild display slide "
+            f"{DISPLAY_SLIDE_NUMBER}"
+        )
     design = np.column_stack(
         [
             np.ones_like(sx),

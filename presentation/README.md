@@ -63,6 +63,14 @@ PowerPointを修正した場合は、再生成で上書きされるため注意�
 `agile-ai-partnership` のGitHub Releaseです。公開前にPowerPointを閉じ、
 GitHub CLIで認証した状態で次を実行します。
 
+10ページ直後の「Gemini 3.1 Agentへ規約とLambda仕様を渡す具体例」は、
+次のスクリプトでプレビュー画像を再生成し、11ページとして挿入できます。
+同じスライドが存在する場合は画像だけを更新し、重複して挿入しません。
+
+```bash
+python3 scripts/insert_agile_ai_partnership_lambda_example.py
+```
+
 ```bash
 python3 scripts/publish_agile_ai_partnership.py status
 python3 scripts/publish_agile_ai_partnership.py publish --dry-run
