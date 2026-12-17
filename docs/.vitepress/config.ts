@@ -137,6 +137,7 @@ mql?.addEventListener('change', (e) => {
   themeConfig: {
     nav: [
       { text: "ホーム", link: "/" },
+      { text: "DRIVE", link: "/drive" },
       { text: "開発ストーリー", link: "/development-story" },
       { text: "Tips集!", link: "/tips" },
       { text: "コラム", link: "/column" },
@@ -152,6 +153,10 @@ mql?.addEventListener('change', (e) => {
       },
     ],
     sidebar: [
+      {
+        text: "DRIVE — AI時代の5つの力",
+        link: "/drive",
+      },
       {
         text: '<span class="highlight-title">序文</span>',
         collapsed: true,
