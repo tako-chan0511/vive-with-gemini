@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="534" viewBox="0 0 600 534" role="img" aria-labelledby="title desc">
+  <title id="title">DRIVE実践サイクル</title>
+  <desc id="desc">人とAIの協働、継続的な価値創造を中心に、D：主体的に動く、I：AI・自動化、V：事実を確認、E：差異を分析、R：改善する、そしてDへと循環します。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 Z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <rect width="600" height="534" fill="#fff"/>
+  <g fill="none" stroke="#94a3b8" stroke-width="4" marker-end="url(#arrow)">
+    <path d="M 377 77 C 435 82 474 108 489 158"/>
+    <path d="M 493 275 C 481 326 452 365 432 382"/>
+    <path d="M 343 431 L 281 431"/>
+    <path d="M 167 388 C 130 362 111 324 116 276"/>
+    <path d="M 144 161 C 173 114 215 83 257 77"/>
+  </g>
+  <circle cx="319" cy="260" r="107" fill="#f3f4f6" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 6"/>
+  <g font-family="Arial, 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" text-anchor="middle">
+    <g fill="#111">
+      <text x="319" y="235" font-size="42" font-weight="700">DRIVE</text>
+      <text x="319" y="273" font-size="17">人とAIの協働</text>
+      <text x="319" y="300" font-size="17">継続的な価値創造</text>
+    </g>
+    <circle cx="319" cy="72" r="60" fill="#2563eb"/>
+    <circle cx="507" cy="218" r="60" fill="#0d9488"/>
+    <circle cx="408" cy="428" r="60" fill="#d97706"/>
+    <circle cx="217" cy="428" r="60" fill="#dc2626"/>
+    <circle cx="128" cy="218" r="60" fill="#0891b2"/>
+    <g fill="#fff">
+      <g font-size="42" font-weight="500">
+        <text x="319" y="70">D</text>
+        <text x="507" y="216">I</text>
+        <text x="408" y="426">V</text>
+        <text x="217" y="426">E</text>
+        <text x="128" y="216">R</text>
+      </g>
+      <g font-size="16" font-weight="500">
+        <text x="319" y="101">主体的に動く</text>
+        <text x="507" y="247">AI・自動化</text>
+        <text x="408" y="457">事実を確認</text>
+        <text x="217" y="457">差異を分析</text>
+        <text x="128" y="247">改善する</text>
+      </g>
+    </g>
+    <text x="319" y="526" font-size="11" fill="#737373">DRIVE実践サイクル（提案）：D → I → V → E → R → D</text>
+  </g>
+</svg>
